@@ -1,0 +1,2 @@
+check git status of folder or project - "git status"
+if you folder or project doesn't have git, initialise git - "git init"
