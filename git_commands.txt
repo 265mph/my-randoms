@@ -1,2 +1,7 @@
 check git status of folder or project - "git status"
+
 if you folder or project doesn't have git, initialise git - "git init"
+
+to see the remote repo (repo on github) your project is connected to - "git remote -v"
+
+to push local project to remote repo on guthub - "git remote add origin [repo url]"
